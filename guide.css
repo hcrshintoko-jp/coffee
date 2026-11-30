@@ -1,0 +1,53 @@
+:root {
+  color-scheme: light;
+  --paper: #fff9f2;
+  --ink: #522c25;
+  --line: #e6dad4;
+  --link: #9c300d;
+  --pale: #f6ede3;
+  font-family: "Open Sans", "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.8; }
+a { color: var(--link); text-underline-offset: .24em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .5rem 2rem;
+  padding: 1rem max(5vw, calc((100vw - 71rem) / 2));
+  border-bottom: 1px solid var(--line);
+}
+.brand img { display: block; width: 9.25rem; height: 2.8rem; object-fit: contain; }
+header nav, .related { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+header nav a { display: inline-flex; align-items: center; min-height: 44px; }
+header nav a, footer a { color: var(--ink); font-weight: 700; text-decoration: none; }
+header nav a[aria-current="page"], header nav a:hover, footer a:hover { text-decoration: underline; }
+main { max-width: 74rem; margin: auto; padding: 2rem clamp(1.2rem, 4vw, 3rem) 4rem; }
+.breadcrumbs { font-size: .88rem; }
+.breadcrumbs span { margin: 0 .5rem; }
+h1, h2 { line-height: 1.35; text-wrap: balance; }
+h1 { margin: 2.5rem 0 .75rem; font-size: clamp(2rem, 5vw, 3.7rem); letter-spacing: -.04em; }
+.lead { max-width: 47rem; margin: 0 0 2.4rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1.3rem; }
+article { overflow: hidden; border: 1px solid var(--line); border-radius: .65rem; background: var(--pale); }
+article img { display: block; width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+article div { padding: 1.25rem; }
+h2 { margin: 0 0 .65rem; font-size: 1.32rem; }
+article p { margin: 0 0 1rem; }
+.related { margin: 2rem 0 0; align-items: center; }
+.related a { padding: .55rem 1rem; border: 1px solid var(--ink); border-radius: .2rem; color: var(--ink); }
+.questions { max-width: 49rem; }
+.questions section { padding: 1.3rem 0; border-top: 1px solid var(--line); }
+.questions p { margin: 0; }
+footer { padding: 1.5rem 5vw; text-align: center; border-top: 1px solid var(--line); }
+@media (max-width: 48rem) {
+  header { padding: .6rem 1.2rem; }
+  header nav { gap: 0 1rem; font-size: .9rem; }
+  main { padding-top: 1rem; }
+}
