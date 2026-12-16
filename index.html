@@ -299,6 +299,7 @@
   .section-head { margin-bottom: 48px; }
   .section-head.center { text-align: center; }
   .section-head.center .section-lead { margin: 0 auto; }
+  #products .bean-guide-link { margin-top: 22px; }
 
   /* =========================================================
      Buttons
@@ -487,6 +488,10 @@
     .header-cta { display: inline-flex; }
     .menu-toggle, .mobile-nav { display: none; }
     .header-logo img { height: 22px; }
+  }
+  @media (min-width: 960px) and (max-width: 1119px) {
+    .header-nav ul { gap: 14px; }
+    .header-nav a { letter-spacing: .04em; }
   }
 
   /* =========================================================
@@ -1926,6 +1931,7 @@
     </a>
     <nav class="header-nav" aria-label="グローバルナビゲーション">
       <ul>
+        <li><a href="/coffee/beans/">コーヒー豆図鑑</a></li>
         <li><a href="/coffee/">コーヒー豆通販</a></li>
         <li><a href="/workshops/">ワークショップ</a></li>
         <li><a href="/stores/">店舗案内</a></li>
@@ -1956,6 +1962,7 @@
       <div class="mobile-nav-section">
         <h5 class="mobile-nav-heading">Products / 商品</h5>
         <ul>
+          <li><a href="/coffee/beans/">コーヒー豆図鑑</a></li>
           <li><a href="/coffee/">コーヒー豆通販</a></li>
           <li><a href="#starter" data-campaign-only="regular">3種飲み比べセット</a></li>
           <li><a href="#subscription">定期便</a></li>
@@ -2261,6 +2268,7 @@
       <h2 class="section-title">商品ラインナップ</h2>
       <p data-campaign-only="regular" class="section-lead">産地ごとに表情の異なる、選び抜かれた7つの豆。<br />焙煎度合いと産地の組合わせで、あなたの一杯が決まります。</p>
       <p class="section-lead" data-campaign-only="winter">冬のごあいさつに、コーヒーの贈りもの。<br />5つの冬ギフトを、写真とともにご紹介します。</p>
+      <a class="btn btn-ghost bean-guide-link" href="/coffee/beans/">コーヒー豆図鑑で7銘柄を比べる</a>
     </div>
 
     <div id="starter" class="starter reveal" data-campaign-only="regular">
@@ -2858,6 +2866,7 @@
         <div>
           <h5>Products</h5>
           <ul>
+            <li><a href="/coffee/beans/">コーヒー豆図鑑</a></li>
             <li><a href="/coffee/#roasted">焙煎豆</a></li>
             <li><a href="/coffee/#green">生豆</a></li>
             <li><a href="#subscription">定期便</a></li>
@@ -2940,7 +2949,7 @@
     // 焙煎豆 (roasted) — 8 items
     { category: 'roasted', name: 'お試し3種飲み比べセット', origin: '浅・中・深 / ミニボトル×3本', desc: '浅煎り・中煎り・深煎りの違いを楽しむセット。販売状況は商品ページでご確認ください。', label: 'Set', image: 'images/product-08.jpg', url: 'https://hasabacoffee.theshop.jp/items/144073495' },
     { category: 'roasted', name: 'パプアニューギニア コルブラン モリタ区画', origin: 'Floral · Fruity / 190g', desc: '華やかな香りとフルーティーな酸味。朝の一杯に。', label: 'Light', image: 'images/product-01.jpg', url: 'https://hasabacoffee.theshop.jp/items/134084642' },
-    { category: 'roasted', name: 'タンザニア コンゴニ', origin: 'Bright · Clean / 160g', desc: '軽やかでスッキリ、キリマンジャロの爽やかさ。', label: 'Medium', image: 'images/product-02.jpg', url: 'https://hasabacoffee.theshop.jp/items/128860234' },
+    { category: 'roasted', name: 'タンザニア コンゴニ', origin: 'Fruity · Bitter / 160g', desc: '果実を思わせる香りと、キレのある苦味。', label: 'Medium Dark', image: 'images/product-02.jpg', url: 'https://hasabacoffee.theshop.jp/items/128860234' },
     { category: 'roasted', name: 'インドネシア マンデリン', origin: 'Deep · Rich / 135g', desc: '深いコクと香ばしさ。アイスコーヒーにも。', label: 'Dark', image: 'images/product-03.jpg', url: 'https://hasabacoffee.theshop.jp/items/128859947' },
     { category: 'roasted', name: 'コスタリカ サンタルシア', origin: 'Floral · EM / 160g', desc: 'EM菌農法。フローラルな香りと透明感のある味。', label: 'Medium', image: 'images/product-04.jpg', url: 'https://hasabacoffee.theshop.jp/items/144072948' },
     { category: 'roasted', name: 'エチオピア モカ シダモ', origin: 'Mocha · Juicy / 160g', desc: 'コーヒーの原点。モカフレーバーとジューシーな余韻。', label: 'Medium', image: 'images/product-05.jpg', url: 'https://hasabacoffee.theshop.jp/items/144072738' },
