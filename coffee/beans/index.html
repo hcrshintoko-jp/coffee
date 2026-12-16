@@ -18,7 +18,7 @@
   <link rel="icon" href="/images/favicon.png">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="stylesheet" href="/guide.css">
-  <link rel="stylesheet" href="beans.css">
+  <link rel="stylesheet" href="beans.css?v=2">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HGTV64MGME"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -57,35 +57,40 @@
       </div>
       <img class="hero-photo" src="/images/starter.jpg" width="1600" height="1235" alt="ハサバの飲み比べセット。左からインドネシア、タンザニア、パプアニューギニアの焙煎豆" fetchpriority="high">
     </div>
-    <nav id="tastes" aria-labelledby="index-title">
+    <nav id="tastes" aria-labelledby="index-title" tabindex="-1">
       <div class="heading">
         <h2 id="index-title">味わいから選ぶ</h2>
-        <a href="#process">精製方法の違いを知る</a>
+        <button class="compare" type="button" aria-haspopup="dialog" hidden>2銘柄を比べる</button>
       </div>
+      <p class="scale">チャートは商品説明と焙煎度をもとにした5段階の目安です。外側ほど強く、味わいは淹れ方によっても変わります。</p>
       <div class="roasts">
-        <section class="level-0">
-          <h3>浅煎り</h3>
-          <a href="#timor-leste"><strong>イーストティモール</strong><span>柑橘の香り</span></a>
-          <a href="#papua-new-guinea"><strong>パプアニューギニア</strong><span>果実の甘み</span></a>
-        </section>
-        <section class="level-1">
-          <h3>中煎り</h3>
-          <a href="#costa-rica"><strong>コスタリカ</strong><span>花の香り</span></a>
-          <a href="#ethiopia"><strong>エチオピア</strong><span>ジューシーな余韻</span></a>
-        </section>
-        <section class="level-2">
-          <h3>中深煎り</h3>
-          <a href="#tanzania"><strong>タンザニア</strong><span>キレのある苦味</span></a>
-        </section>
-        <section class="level-3">
-          <h3>深煎り</h3>
-          <a href="#kenya"><strong>ケニア</strong><span>力強い香り</span></a>
-          <a href="#indonesia"><strong>インドネシア</strong><span>まろやかなコク</span></a>
-        </section>
+        <a href="#timor-leste" class="level-0">
+          <span class="summary-text"><span class="roast">浅煎り</span><strong>イーストティモール</strong><span>柑橘の香り</span><span class="more">詳しく見る</span></span>
+        </a>
+        <a href="#papua-new-guinea" class="level-0">
+          <span class="summary-text"><span class="roast">浅煎り</span><strong>パプアニューギニア</strong><span>果実の甘み</span><span class="more">詳しく見る</span></span>
+        </a>
+        <a href="#costa-rica" class="level-1">
+          <span class="summary-text"><span class="roast">中煎り</span><strong>コスタリカ</strong><span>花の香り</span><span class="more">詳しく見る</span></span>
+        </a>
+        <a href="#ethiopia" class="level-1">
+          <span class="summary-text"><span class="roast">中煎り</span><strong>エチオピア</strong><span>ジューシーな余韻</span><span class="more">詳しく見る</span></span>
+        </a>
+        <a href="#tanzania" class="level-2">
+          <span class="summary-text"><span class="roast">中深煎り</span><strong>タンザニア</strong><span>キレのある苦味</span><span class="more">詳しく見る</span></span>
+        </a>
+        <a href="#kenya" class="level-3">
+          <span class="summary-text"><span class="roast">深煎り</span><strong>ケニア</strong><span>力強い香り</span><span class="more">詳しく見る</span></span>
+        </a>
+        <a href="#indonesia" class="level-3">
+          <span class="summary-text"><span class="roast">深煎り</span><strong>インドネシア</strong><span>まろやかなコク</span><span class="more">詳しく見る</span></span>
+        </a>
       </div>
       <p class="fine">焙煎度は公式ショップの単品ボトルを基準にしています。取り扱い銘柄や在庫は店舗によって異なります。</p>
+      <a class="process-link" href="#process">精製方法の違いを知る</a>
     </nav>
-    <article class="profile level-0" id="timor-leste" aria-labelledby="timor-leste-title">
+    <!-- data-taste は、商品説明と単品の焙煎度をもとにした相対的な目安。酸味・苦味・甘み・コク・香りの順で1〜5。 -->
+    <article class="profile level-0" id="timor-leste" data-taste="4 2 3 4 4" aria-labelledby="timor-leste-title">
       <div class="identity">
         <p class="eyebrow" lang="en">Timor-Leste</p>
         <h2 id="timor-leste-title">イーストティモール</h2>
@@ -120,7 +125,7 @@
         </div>
       </div>
     </article>
-    <article class="profile level-0" id="papua-new-guinea" aria-labelledby="papua-new-guinea-title">
+    <article class="profile level-0" id="papua-new-guinea" data-taste="4 1 5 4 4" aria-labelledby="papua-new-guinea-title">
       <div class="identity">
         <p class="eyebrow" lang="en">Papua New Guinea</p>
         <h2 id="papua-new-guinea-title">パプアニューギニア</h2>
@@ -155,7 +160,7 @@
         </div>
       </div>
     </article>
-    <article class="profile level-1" id="costa-rica" aria-labelledby="costa-rica-title">
+    <article class="profile level-1" id="costa-rica" data-taste="3 2 4 3 5" aria-labelledby="costa-rica-title">
       <div class="identity">
         <p class="eyebrow" lang="en">Costa Rica</p>
         <h2 id="costa-rica-title">コスタリカ</h2>
@@ -190,7 +195,7 @@
         </div>
       </div>
     </article>
-    <article class="profile level-1" id="ethiopia" aria-labelledby="ethiopia-title">
+    <article class="profile level-1" id="ethiopia" data-taste="4 2 4 3 5" aria-labelledby="ethiopia-title">
       <div class="identity">
         <p class="eyebrow" lang="en">Ethiopia</p>
         <h2 id="ethiopia-title">エチオピア</h2>
@@ -225,7 +230,7 @@
         </div>
       </div>
     </article>
-    <article class="profile level-2" id="tanzania" aria-labelledby="tanzania-title">
+    <article class="profile level-2" id="tanzania" data-taste="3 4 3 4 4" aria-labelledby="tanzania-title">
       <div class="identity">
         <p class="eyebrow" lang="en">Tanzania</p>
         <h2 id="tanzania-title">タンザニア</h2>
@@ -260,7 +265,7 @@
         </div>
       </div>
     </article>
-    <article class="profile level-3" id="kenya" aria-labelledby="kenya-title">
+    <article class="profile level-3" id="kenya" data-taste="2 5 3 5 5" aria-labelledby="kenya-title">
       <div class="identity">
         <p class="eyebrow" lang="en">Kenya</p>
         <h2 id="kenya-title">ケニア</h2>
@@ -295,7 +300,7 @@
         </div>
       </div>
     </article>
-    <article class="profile level-3" id="indonesia" aria-labelledby="indonesia-title">
+    <article class="profile level-3" id="indonesia" data-taste="1 4 3 5 4" aria-labelledby="indonesia-title">
       <div class="identity">
         <p class="eyebrow" lang="en">Indonesia</p>
         <h2 id="indonesia-title">インドネシア</h2>
@@ -353,54 +358,22 @@
   </main>
   <footer><a href="/">HASABA COFFEE ROASTERS®</a></footer>
 
-  <dialog aria-labelledby="compare-title">
-    <form method="dialog">
-      <h2 id="compare-title">2銘柄を比べる</h2>
-      <button type="submit" autofocus>閉じる</button>
-    </form>
-    <div class="pair">
-      <section><label class="choice"><span aria-hidden="true"></span><select aria-label="1つ目の銘柄"></select></label><div aria-live="polite"></div></section>
-      <section><label class="choice"><span aria-hidden="true"></span><select aria-label="2つ目の銘柄"></select></label><div aria-live="polite"></div></section>
+  <dialog id="bean-viewer" aria-labelledby="compare-title">
+    <div class="viewer-bar">
+      <button type="button" id="switch-view">ほかの豆と比べる</button>
+      <button type="button" id="dismiss" autofocus>閉じる<span aria-hidden="true">×</span></button>
     </div>
+    <section id="comparison" hidden>
+      <h2 id="compare-title">2銘柄を比べる</h2>
+      <div class="pair">
+        <label class="choice"><span aria-hidden="true"></span><select aria-label="1つ目の銘柄"></select></label>
+        <label class="choice"><span aria-hidden="true"></span><select aria-label="2つ目の銘柄"></select></label>
+      </div>
+      <div class="overlay" aria-live="polite"></div>
+      <p class="scale">商品説明と焙煎度をもとにした5段階の目安です。外側ほど強く感じられます。</p>
+      <div class="pair pair-details"></div>
+    </section>
   </dialog>
-  <script>
-    // Build the comparison from the same profiles, so changes to the guide stay in sync.
-    const dialog = document.querySelector('dialog');
-    if (dialog && typeof dialog.showModal === 'function') {
-      const profiles = Array.from(document.querySelectorAll('.profile'));
-      const selectors = Array.from(dialog.querySelectorAll('select'));
-      function compare() {
-        selectors.forEach((select, side) => {
-          for (const option of select.options) {
-            option.disabled = option.value === selectors[1 - side].value;
-          }
-          const source = document.getElementById(select.value);
-          select.previousElementSibling.textContent = source.querySelector('h2').textContent;
-          const details = document.createElement('a');
-          details.href = '#' + source.id;
-          details.textContent = 'この豆を詳しく見る';
-          details.addEventListener('click', () => dialog.close());
-          const fields = ['.photo img', '.lot', '.notes h3', '.facts'];
-          select.parentElement.nextElementSibling.replaceChildren(
-            ...fields.map(field => source.querySelector(field).cloneNode(true)), details
-          );
-        });
-      }
-      selectors.forEach((select, side) => {
-        for (const profile of profiles) {
-          select.add(new Option(profile.querySelector('h2').textContent, profile.id));
-        }
-        select.value = side ? 'ethiopia' : 'costa-rica';
-        select.addEventListener('change', compare);
-      });
-      document.querySelectorAll('.compare').forEach(button => {
-        button.hidden = false;
-        button.addEventListener('click', () => {
-          compare();
-          dialog.showModal();
-        });
-      });
-    }
-  </script>
+  <script src="beans.js?v=1"></script>
 </body>
 </html>
