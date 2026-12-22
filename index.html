@@ -11,7 +11,7 @@
 <meta name="description" content="HASABA COFFEE ROASTERS® - 沖縄・宮古島の焙煎所。「珈琲は、生鮮飲料」をコンセプトに、ニュークロップのみを焙煎したフレッシュなコーヒー豆通販／ハンドドリップ・焙煎ワークショップ／直営3店舗。定期便あり。" />
 <meta name="keywords" content="コーヒー豆,スペシャルティコーヒー,焙煎,通販,宮古島,沖縄,ニュークロップ,焙煎ワークショップ,ハンドドリップ,新所沢,定期便" />
 <meta name="author" content="HASABA COFFEE ROASTERS®" />
-<meta name="robots" content="index, follow" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large" />
 <meta name="format-detection" content="telephone=no, email=no, address=no" />
 
@@ -87,7 +87,8 @@
   "description": "沖縄・宮古島の焙煎所。「珈琲は、生鮮飲料」をコンセプトに、ニュークロップのみを焙煎し全国へお届けしています。",
   "sameAs": [
     "https://hasabacoffee.theshop.jp/"
-  ]
+  ],
+  "@id": "https://hasabacoffee.com/#org"
 }
 </script>
 
@@ -100,7 +101,11 @@
   "@type": "WebSite",
   "name": "HASABA COFFEE ROASTERS®",
   "url": "https://hasabacoffee.com/",
-  "inLanguage": "ja"
+  "inLanguage": "ja",
+  "@id": "https://hasabacoffee.com/#website",
+  "publisher": {
+    "@id": "https://hasabacoffee.com/#org"
+  }
 }
 </script>
 
@@ -112,9 +117,10 @@
 {
   "@context": "https://schema.org",
   "@type": "CafeOrCoffeeShop",
+  "@id": "https://shintoko.hasabacoffee.com/#store",
   "name": "HASABA COFFEE 新所沢店",
+  "url": "https://hasabacoffee.com/#store-shintoko",
   "image": "https://hasabacoffee.com/images/store-shintoko.jpg",
-  "url": "https://hasabacoffee.com/#shintoko-guide",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "松葉町16-14",
@@ -123,33 +129,129 @@
     "postalCode": "359-0044",
     "addressCountry": "JP"
   },
-  "specialOpeningHoursSpecification": [{
-    "@type": "OpeningHoursSpecification",
-    "validFrom": "2026-10-12",
-    "validThrough": "2026-10-12",
-    "opens": "00:00",
-    "closes": "00:00"
-  }],
+  "sameAs": [
+    "https://www.instagram.com/hasabacoffee_shintoko/"
+  ],
+  "parentOrganization": {
+    "@id": "https://hasabacoffee.com/#org",
+    "@type": "Organization",
+    "name": "HASABA COFFEE ROASTERS",
+    "url": "https://hasabacoffee.com/"
+  },
   "openingHoursSpecification": [
     {
       "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday","Tuesday","Wednesday"],
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ],
       "opens": "07:00",
-      "closes": "17:00"
+      "closes": "17:00",
+      "validThrough": "2026-12-31"
     },
     {
       "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Thursday","Friday"],
+      "dayOfWeek": [
+        "Thursday",
+        "Friday"
+      ],
       "opens": "07:00",
-      "closes": "20:00"
+      "closes": "20:00",
+      "validThrough": "2026-12-31"
     },
     {
       "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Saturday","Sunday"],
+      "dayOfWeek": [
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "10:00",
+      "closes": "16:00",
+      "validThrough": "2026-12-31"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "opens": "07:00",
+      "closes": "17:00",
+      "validFrom": "2027-01-01"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Friday"
+      ],
+      "opens": "07:00",
+      "closes": "18:00",
+      "validFrom": "2027-01-01"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "18:00",
+      "validFrom": "2027-01-01"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Sunday"
+      ],
+      "opens": "10:00",
+      "closes": "16:00",
+      "validFrom": "2027-01-01"
+    }
+  ],
+  "specialOpeningHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "validFrom": "2026-12-28",
+      "validThrough": "2026-12-28",
       "opens": "10:00",
       "closes": "16:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "validFrom": "2026-12-29",
+      "validThrough": "2026-12-31",
+      "opens": "00:00",
+      "closes": "00:00"
     }
-  ]
+  ],
+  "department": {
+    "@type": "BarOrPub",
+    "@id": "https://shintoko.hasabacoffee.com/#hasabar",
+    "name": "HASABAR",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "松葉町16-14",
+      "addressLocality": "所沢市",
+      "addressRegion": "埼玉県",
+      "postalCode": "359-0044",
+      "addressCountry": "JP"
+    },
+    "url": "https://shintoko.hasabacoffee.com/articles/hours-2027/",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "18:00",
+        "closes": "22:00",
+        "validFrom": "2027-01-01"
+      }
+    ]
+  }
 }
 </script>
 
@@ -1918,6 +2020,17 @@
 
   gtag('config', 'AW-18175510851');
 </script>
+<style>
+[data-until-december][hidden]{display:none!important}
+.sh-hours-block{margin:14px 0 18px;line-height:1.7;font-variant-numeric:tabular-nums;font-size:14px;letter-spacing:normal}
+article .sh-hours-block,article .sh-hours-block [data-until-december]{padding:0}
+@media(max-width:768px){#stores .stores-grid > #store-shintoko.store-card{width:min(360px,calc(100vw - 32px));max-width:calc(100vw - 32px)}}
+.sh-hours-block .sh-period{display:block;font-weight:700;font-size:14px;margin:12px 0 4px}
+.sh-hours-block .sh-time{display:flex;justify-content:space-between;flex-wrap:wrap;gap:0 8px;padding:4px 0;border-bottom:1px solid #79503a30}
+.sh-hours-block .sh-time b{font-weight:600;white-space:nowrap}
+.sh-hours-block .sh-note{display:block;font-size:13px;line-height:1.65;margin-top:7px}
+.sh-hours-block a.sh-link{display:inline-block;margin:12px 0 0;text-decoration:underline;text-underline-offset:4px;font-size:13px;color:#883d28;line-height:1.7}
+</style>
 </head>
 <body>
 
@@ -2070,13 +2183,19 @@
       <div>
         <h3>新所沢駅 東口から徒歩1分</h3>
         <p class="shintoko-address">HASABA COFFEE 新所沢店<br />〒359-0044 埼玉県所沢市松葉町16-14</p>
-        <dl class="shintoko-hours">
-          <div><dt>月・火・水</dt><dd>7:00–17:00</dd></div>
-          <div><dt>木・金</dt><dd>7:00–20:00</dd></div>
-          <div><dt>土・日</dt><dd>10:00–16:00</dd></div>
-          <div><dt>定休日</dt><dd>祝日</dd></div>
-        </dl>
-        <p class="shintoko-closed">10月12日（月・祝）は休業いたします。</p>
+        <div class="sh-hours-block">
+    <div data-until-december>
+      <strong class="sh-period">2026年12月まで</strong>
+      <div class="sh-time"><span>月〜水</span><b>7:00〜17:00</b></div><div class="sh-time"><span>木・金</span><b>7:00〜20:00</b></div><div class="sh-time"><span>土・日</span><b>10:00〜16:00</b></div>
+      <span class="sh-note">祝日休業。12月28日（月）は10:00〜16:00の短縮営業、29日（火）〜31日（木）は休業です。</span>
+    </div>
+    <strong class="sh-period">2027年1月からのカフェ営業時間</strong>
+    <div class="sh-time"><span>月〜木</span><b>7:00〜17:00</b></div><div class="sh-time"><span>金</span><b>7:00〜18:00</b></div><div class="sh-time"><span>土</span><b>10:00〜18:00</b></div><div class="sh-time"><span>日</span><b>10:00〜16:00</b></div>
+    <strong class="sh-period">HASABAR</strong>
+    <div class="sh-time"><span>金・土</span><b>18:00〜22:00</b></div>
+    <span class="sh-note">年始・臨時休業日は通常と異なります。</span>
+    <a class="sh-link" href="https://shintoko.hasabacoffee.com/articles/hours-2027/">2027年1月からの営業時間のお知らせ →</a>
+  </div>
         <a class="shintoko-instagram" href="https://www.instagram.com/hasabacoffee_shintoko/" target="_blank" rel="noopener">新所沢店のお知らせをInstagramで見る →</a>
       </div>
       <iframe class="shintoko-map" src="https://www.google.com/maps?q=%E5%9F%BC%E7%8E%89%E7%9C%8C%E6%89%80%E6%B2%A2%E5%B8%82%E6%9D%BE%E8%91%89%E7%94%BA16-14&amp;output=embed" title="新所沢店のアクセス地図" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
@@ -2098,6 +2217,7 @@
         <a class="btn btn-ghost" href="#products">5つのギフトを見る</a>
       </div>
       <p class="winter-note">ご注文は冬ギフト特設ページから。<br />送料・発送目安は各商品ページでご確認ください。</p>
+      <p class="winter-note"><a href="https://shintoko.hasabacoffee.com/articles/hours-2027/">新所沢店｜2027年1月からの営業時間のお知らせ →</a></p>
       <p class="winter-note"><a href="#store-shintoko">新所沢店の場所・営業時間はこちら →</a></p>
     </div>
     <figure class="winter-notice-image">
@@ -2566,10 +2686,22 @@
           <dl class="store-info">
             <div><dt>Address</dt><dd>〒359-0044<br />埼玉県所沢市松葉町16-14</dd></div>
             <div><dt>Access</dt><dd>西武新宿線 新所沢駅 東口より徒歩1分</dd></div>
-            <div><dt>Open</dt><dd>月・火・水 7:00 – 17:00<br />木・金 7:00 – 20:00<br />土・日 10:00 – 16:00</dd></div>
-            <div><dt>定休日</dt><dd>祝日<br />10月12日（月・祝）は休業</dd></div>
+
              <div><dt>Workshop</dt><dd>焙煎：土・日/ハンドドリップ：月・火・水</dd></div>
           </dl>
+          <div class="sh-hours-block">
+    <div data-until-december>
+      <strong class="sh-period">2026年12月まで</strong>
+      <div class="sh-time"><span>月〜水</span><b>7:00〜17:00</b></div><div class="sh-time"><span>木・金</span><b>7:00〜20:00</b></div><div class="sh-time"><span>土・日</span><b>10:00〜16:00</b></div>
+      <span class="sh-note">祝日休業。12月28日（月）は10:00〜16:00の短縮営業、29日（火）〜31日（木）は休業です。</span>
+    </div>
+    <strong class="sh-period">2027年1月からのカフェ営業時間</strong>
+    <div class="sh-time"><span>月〜木</span><b>7:00〜17:00</b></div><div class="sh-time"><span>金</span><b>7:00〜18:00</b></div><div class="sh-time"><span>土</span><b>10:00〜18:00</b></div><div class="sh-time"><span>日</span><b>10:00〜16:00</b></div>
+    <strong class="sh-period">HASABAR</strong>
+    <div class="sh-time"><span>金・土</span><b>18:00〜22:00</b></div>
+    <span class="sh-note">年始・臨時休業日は通常と異なります。</span>
+    <a class="sh-link" href="https://shintoko.hasabacoffee.com/articles/hours-2027/">2027年1月からの営業時間のお知らせ →</a>
+  </div>
           <a href="https://www.google.com/maps/place/HASABA+COFFEE+%E6%96%B0%E6%89%80%E6%B2%A2%E5%BA%97/@35.807828,139.4573459,17z/data=!3m1!5s0x6018ddc548f602e7:0x3e7e6f789235bbb6!4m15!1m8!3m7!1s0x6018ddc54861b555:0x8bf08e8c848a8506!2z44CSMzU5LTAwNDQg5Z-8546J55yM5omA5rKi5biC5p2-6JGJ55S677yR77yW4oiS77yR77yU!3b1!8m2!3d35.807828!4d139.4573459!16s%2Fg%2F12hk9c22k!3m5!1s0x6018dd5656f66507:0x386c0ee9c1a4a0dc!8m2!3d35.8077914!4d139.4573781!16s%2Fg%2F11yj_97h43" target="_blank" rel="noopener" class="btn btn-ghost btn-arrow">Google Map で開く</a>
         </div>
       </article>
@@ -3607,5 +3739,18 @@
   })();
 </script>
 
+<script>
+(function () {
+  const boundary = Date.parse('2027-01-01T00:00:00+09:00');
+  function selectHours() {
+    const after = Date.now() >= boundary;
+    document.querySelectorAll('[data-until-december]').forEach(el => { el.hidden = after; });
+  }
+  selectHours();
+  window.addEventListener('pageshow', selectHours);
+  document.addEventListener('visibilitychange', selectHours);
+  if (Date.now() < boundary && boundary-Date.now() < 2147483000) setTimeout(selectHours, boundary-Date.now()+100);
+})();
+</script>
 </body>
 </html>
